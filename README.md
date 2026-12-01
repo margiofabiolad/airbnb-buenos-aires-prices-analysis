@@ -53,3 +53,5 @@ The dataset (listings.zip) is included in this repository.
 
 Built by [Margionet](https://github.com/margiofabiolad) — physicist transitioning
 into data analysis, with a background in statistical research from astrophysics.
+
+Built with assistance from Claude (Anthropic); analysis reviewed and interpreted by the author.
